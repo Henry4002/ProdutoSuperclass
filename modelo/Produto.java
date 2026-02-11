@@ -36,4 +36,13 @@ public class Produto {
                 Preço: %.2f""".formatted(nome,anoLancamento,genero,preco);
         System.out.println(info);
     }
+    public double aplicarDesconto(double desconto){
+        if (desconto <= 0) {
+            System.out.println("Coloque um valor acima de zero.");
+        } else {
+            double valorDesconto = preco * (desconto/100);
+            preco -= valorDesconto;
+        }
+        return preco;
+    }
 }

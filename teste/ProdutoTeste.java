@@ -11,5 +11,10 @@ public class ProdutoTeste {
 
         serie1.infoObra();
         filme1.infoObra();
+        serie1.aplicarDesconto(20);
+        filme1.aplicarDesconto(40);
+        serie1.infoObra();
+        filme1.infoObra();
+
     }
 }
